@@ -25,7 +25,7 @@
 
 - branch명은 아래의 컨벤션을 맞춘다.
 
-`master` `develop-fe` `develop-be` `release-*` `hotfix-*` `feature-{issue번호}`
+`master` `develop-fe` `develop-be` `release-*` `hotfix-*` `feature/{issue-number}-{feature-name}`
 - 예시) `feature-#27`
 
 ## [Issue 컨벤션]()
